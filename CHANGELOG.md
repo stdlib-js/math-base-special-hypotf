@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-05)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`6c883b2`](https://github.com/stdlib-js/stdlib/commit/6c883b2e90fb6d0e40e478d7f8bb0adf05482a96) - **refactor:** use `constants/float32/nan` in `math/base/special/hypotf` [(#17396)](https://github.com/stdlib-js/stdlib/pull/17396) _(by Kartik)_
 -   [`8325057`](https://github.com/stdlib-js/stdlib/commit/8325057f59dacc6c43fbb3fa5c1026bf3cc5c296) - **docs:** add equations [(#14695)](https://github.com/stdlib-js/stdlib/pull/14695) _(by Karan Anand)_
 -   [`22fe7a6`](https://github.com/stdlib-js/stdlib/commit/22fe7a64a77d8fecc54da41dac870f2249b0c731) - **bench:** update benchmarks to use decimal literals [(#13849)](https://github.com/stdlib-js/stdlib/pull/13849) _(by Karan Anand)_
 -   [`deef5b8`](https://github.com/stdlib-js/stdlib/commit/deef5b87a2cc2deb0f4214079f5f33aaec3f19fc) - **test:** migrate `math/base/special/hypotf` to ULP-based testing [(#12808)](https://github.com/stdlib-js/stdlib/pull/12808) _(by Philipp Burckhardt)_
@@ -27,9 +28,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Kartik
 -   Philipp Burckhardt
 
 </section>
